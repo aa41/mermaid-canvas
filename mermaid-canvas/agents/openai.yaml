@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mermaid Canvas"
+  short_description: "Design, validate, and visualize rigorous diagrams"
+  default_prompt: "Use $mermaid-canvas to analyze this requirement, produce a validated Mermaid diagram, and guide me through image generation."

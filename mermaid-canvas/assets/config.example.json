@@ -1,0 +1,17 @@
+{
+  "base_url": "https://api.openai.com/v1",
+  "model": "gpt-image-2",
+  "api_key": "",
+  "api_key_env": "OPENAI_API_KEY",
+  "size": "auto",
+  "size_policy": "standard",
+  "size_fallback": "standard",
+  "size_long_edge": 1536,
+  "quality": "high",
+  "output_format": "png",
+  "background": "opaque",
+  "moderation": "auto",
+  "input_fidelity": "high",
+  "timeout_seconds": 600,
+  "extra_headers": {}
+}

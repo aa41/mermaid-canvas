@@ -1,0 +1,9 @@
+{
+  "name": "mermaid-canvas-skill-runtime",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pinned Mermaid CLI runtime for syntax validation and SVG rendering.",
+  "dependencies": {
+    "@mermaid-js/mermaid-cli": "11.16.0"
+  }
+}

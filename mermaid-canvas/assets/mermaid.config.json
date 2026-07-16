@@ -1,0 +1,13 @@
+{
+  "securityLevel": "strict",
+  "theme": "neutral",
+  "fontFamily": "Inter, Arial, sans-serif",
+  "flowchart": {
+    "htmlLabels": false,
+    "curve": "basis"
+  },
+  "sequence": {
+    "useMaxWidth": true,
+    "wrap": true
+  }
+}

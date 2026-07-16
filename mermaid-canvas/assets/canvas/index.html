@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mermaid Canvas</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar" data-screen-label="Mermaid Canvas 工作台">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <div class="brand-copy">
+          <strong>Mermaid Canvas</strong>
+          <small>Diagram review workspace</small>
+        </div>
+      </div>
+
+      <div class="task-context">
+        <span class="task-label">当前任务</span>
+        <span id="task-title" class="task-title">正在载入…</span>
+        <span id="phase-badge" class="phase-badge">loading</span>
+      </div>
+
+      <nav class="controls" aria-label="画布控制">
+        <div class="control-group" aria-label="缩放">
+          <button id="zoom-out" type="button" aria-label="缩小画布">−</button>
+          <span id="zoom-label" class="zoom-readout">100%</span>
+          <button id="zoom-in" type="button" aria-label="放大画布">＋</button>
+        </div>
+        <button id="fit" type="button" class="text-button">适合画布</button>
+        <button id="reset-layout" type="button" class="text-button">重置布局</button>
+      </nav>
+    </header>
+
+    <main id="viewport" class="viewport" aria-label="图表审阅无限画布">
+      <div id="stage" class="stage">
+        <svg id="edges" class="edges" viewBox="0 0 16000 10000" aria-hidden="true"></svg>
+        <div id="nodes" class="nodes"></div>
+      </div>
+
+      <aside class="legend" aria-label="节点类型图例">
+        <span class="legend-title">内容类型</span>
+        <div><i class="dot request"></i>输入</div>
+        <div><i class="dot mermaid"></i>Mermaid</div>
+        <div><i class="dot prompt"></i>提示词</div>
+        <div><i class="dot image"></i>图片</div>
+        <div><i class="dot final"></i>最终稿</div>
+      </aside>
+
+      <aside class="minimap-wrap" aria-label="画布缩略图">
+        <div class="minimap-heading">导航</div>
+        <canvas id="minimap" width="232" height="136"></canvas>
+      </aside>
+
+      <div class="help">拖动画布移动 · 滚轮缩放 · 拖动卡片标题调整布局</div>
+    </main>
+
+    <template id="node-template">
+      <article class="node-card">
+        <header class="node-header">
+          <span class="node-kicker"></span>
+          <span class="node-title"></span>
+          <span class="node-meta"></span>
+        </header>
+        <div class="node-body"></div>
+      </article>
+    </template>
+
+    <dialog id="media-preview" class="preview-dialog" aria-labelledby="preview-title">
+      <section class="preview-shell" data-screen-label="媒体预览">
+        <header class="preview-header">
+          <div class="preview-heading">
+            <span class="preview-eyebrow">专注预览</span>
+            <h2 id="preview-title">媒体预览</h2>
+          </div>
+          <div class="preview-actions">
+            <div class="preview-zoom-controls" aria-label="预览缩放">
+              <button id="preview-zoom-out" type="button" aria-label="缩小预览">−</button>
+              <span id="preview-zoom-label">100%</span>
+              <button id="preview-zoom-in" type="button" aria-label="放大预览">＋</button>
+            </div>
+            <button id="preview-fit" type="button" class="preview-text-button">适合窗口</button>
+            <button id="preview-actual" type="button" class="preview-text-button">1:1</button>
+            <a id="preview-open" class="preview-link" target="_blank" rel="noopener">打开原图</a>
+            <button id="preview-close" type="button" class="preview-close">关闭</button>
+          </div>
+        </header>
+        <div id="preview-viewport" class="preview-viewport">
+          <img id="preview-image" alt="" draggable="false" />
+        </div>
+        <footer class="preview-footer">
+          <span>滚轮缩放</span>
+          <span>拖动查看细节</span>
+          <span>双击切换 100% / 适合窗口</span>
+          <span>Esc 关闭</span>
+        </footer>
+      </section>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>

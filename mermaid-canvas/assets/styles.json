@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "attribution": "Style categories informed by YouMind-OpenLab/awesome-gpt-image-2 (CC BY 4.0); all prompts below are original diagram-specific templates.",
+  "styles": {
+    "serious-enterprise": {
+      "name_zh": "严肃企业",
+      "use_for": "executive architecture, governance, finance, compliance, enterprise platforms",
+      "palette": "navy, slate, white, restrained cyan accents",
+      "prompt": "Render as a sober enterprise systems diagram with precise geometric containers, disciplined grid alignment, restrained navy and slate palette, crisp white space, subtle depth, understated icons, and presentation-grade typography. Use visual hierarchy suitable for an architecture review board: strong boundary titles, consistent component cards, clear protocol labels, and calm emphasis on critical paths.",
+      "avoid": "cartoon decoration, playful stickers, neon overload, dramatic perspective, ornamental clutter"
+    },
+    "scientific-research": {
+      "name_zh": "科研论文",
+      "use_for": "research pipelines, experiments, algorithms, scientific systems",
+      "palette": "white, cool gray, cobalt, teal, one controlled highlight color",
+      "prompt": "Render as a publication-grade scientific figure with a white background, fine vector-like strokes, measured cobalt and teal accents, compact legends, disciplined panel grouping, unambiguous arrowheads, and typography resembling a high-quality peer-reviewed paper. Make inputs, transformations, measurements, controls, and outputs visually distinct without decorative noise.",
+      "avoid": "photorealistic scenes, glossy marketing effects, vague arrows, excessive gradients, illegible microtext"
+    },
+    "academic-publication": {
+      "name_zh": "学术出版",
+      "use_for": "textbook diagrams, conference slides, formal explanatory visuals",
+      "palette": "warm white, charcoal, muted blue, muted burgundy",
+      "prompt": "Render as a refined academic textbook diagram: balanced margins, clear numbered stages, restrained serif-and-sans typography pairing, flat vector shapes, thin charcoal connectors, muted blue and burgundy emphasis, and caption-ready composition. Prioritize explanatory clarity and reproducible visual conventions over spectacle.",
+      "avoid": "cinematic lighting, character mascots, uncontrolled color coding, perspective distortion"
+    },
+    "medical-clinical": {
+      "name_zh": "医疗临床",
+      "use_for": "clinical pathways, patient journeys, care coordination, medical systems",
+      "palette": "sterile white, clinical blue, mint, safety amber, alert red",
+      "prompt": "Render as a precise clinical workflow graphic with hygienic white space, clinical blue and mint surfaces, safety amber for cautions, alert red only for critical exceptions, standardized medical pictograms, clear responsibility lanes, and calm high-legibility typography. Distinguish patient actions, clinician actions, systems, decisions, and safety checks consistently.",
+      "avoid": "graphic anatomy, playful medical cartoons, ambiguous risk colors, decorative textures"
+    },
+    "minimal-editorial": {
+      "name_zh": "极简编辑",
+      "use_for": "product narratives, strategy maps, clean explainers, editorial presentations",
+      "palette": "ivory, black, soft gray, one saturated accent",
+      "prompt": "Render as premium minimalist editorial information design with generous ivory negative space, sharp black typography, hairline connectors, simple rectangular and circular forms, and exactly one saturated accent color for the primary narrative. Use strong alignment, confident scale contrast, and almost no ornament.",
+      "avoid": "dense dashboards, multiple competing accents, drop-shadow stacks, decorative icons"
+    },
+    "playful-vibrant": {
+      "name_zh": "活泼明快",
+      "use_for": "onboarding, education, community products, friendly product flows",
+      "palette": "coral, sky blue, lemon, mint, violet on warm white",
+      "prompt": "Render as a lively but professional educational infographic with rounded cards, friendly coral and sky-blue anchors, lemon and mint highlights, soft tactile shadows, cheerful micro-illustrations, and highly legible labels. Keep the flow rigorous while making the experience welcoming and easy to scan.",
+      "avoid": "random confetti over labels, childish typography, inconsistent shapes, low-contrast pastel text"
+    },
+    "anime-cel": {
+      "name_zh": "二次元赛璐璐",
+      "use_for": "anime-themed explainers, game systems, creator tools, youth products",
+      "palette": "clean white, ink navy, vivid cyan, magenta, warm highlights",
+      "prompt": "Render as polished anime cel-shaded information art with clean ink contours, flat controlled shading, vivid cyan and magenta accents, energetic but orderly composition, and a small set of original non-branded character or object motifs that support the diagram. Keep all actual nodes, labels, and arrows in crisp UI-like panels rather than embedding critical text in character art.",
+      "avoid": "copyrighted characters, fan-art imitation, overloaded action effects, warped text, hidden arrows"
+    },
+    "chibi-kawaii": {
+      "name_zh": "Q版可爱",
+      "use_for": "beginner tutorials, lightweight processes, family or lifestyle products",
+      "palette": "cream, peach, baby blue, lavender, soft green",
+      "prompt": "Render as a compact chibi-kawaii diagram system with rounded capsule nodes, soft cream surfaces, peach and baby-blue accents, tiny original mascot cues, gentle outlines, and clear sticker-like grouping. Preserve a disciplined reading order and keep every label on a clean high-contrast plate.",
+      "avoid": "overly childish clutter, tiny unreadable type, mascot overlap, candy colors without hierarchy"
+    },
+    "cyberpunk-sci-fi": {
+      "name_zh": "赛博科幻",
+      "use_for": "AI platforms, security, distributed systems, futuristic product concepts",
+      "palette": "near-black, electric cyan, ultraviolet, controlled warning orange",
+      "prompt": "Render as a sophisticated futuristic systems HUD on a near-black field with electric cyan paths, ultraviolet component halos, controlled warning orange, precise grid coordinates, layered translucent panels, subtle scanline texture, and high-end science-fiction interface typography. Make topology and boundaries more important than atmospheric effects.",
+      "avoid": "illegible neon bloom, noisy city backgrounds, random code glyphs, weak contrast, decorative wires"
+    },
+    "isometric-3d": {
+      "name_zh": "等距3D",
+      "use_for": "infrastructure, deployment, physical-digital systems, platform ecosystems",
+      "palette": "soft neutral base with blue, teal, amber functional coding",
+      "prompt": "Render as an isometric 3D systems illustration with consistent 30-degree projection, clean modular blocks, restrained soft shadows, blue-teal-amber functional coding, visible containment layers, and connector routes that remain unambiguous in depth. Place exact labels on front-facing plates and avoid perspective that changes logical adjacency.",
+      "avoid": "photorealistic clutter, inconsistent vanishing points, hidden connectors, floating unlabeled objects"
+    },
+    "blueprint-technical": {
+      "name_zh": "工程蓝图",
+      "use_for": "engineering systems, protocols, hardware, technical specifications",
+      "palette": "deep blueprint blue, white linework, cyan measurements, amber callouts",
+      "prompt": "Render as a rigorous engineering blueprint with deep blue substrate, precise white vector linework, cyan dimensions and alignment guides, amber callouts for critical constraints, component reference numbers, clean legends, and technical drafting typography. Use diagrammatic precision rather than faux wear or decorative drafting marks.",
+      "avoid": "illegible handwriting, excessive paper damage, ornamental measurements, vague component silhouettes"
+    },
+    "chinese-ink": {
+      "name_zh": "国风水墨",
+      "use_for": "cultural products, strategic narratives, knowledge maps, elegant conceptual systems",
+      "palette": "rice paper, ink black, mineral blue, cinnabar red",
+      "prompt": "Render as restrained Chinese ink-and-paper information design with warm rice-paper space, controlled ink washes around boundaries, mineral-blue grouping, cinnabar-red emphasis seals, elegant brush-inspired accents, and modern high-legibility Chinese-capable typography. Keep connectors crisp and structural even when surrounding textures are organic.",
+      "avoid": "dense calligraphy replacing labels, decorative landscapes obscuring topology, uncontrolled ink bleed"
+    },
+    "retro-pixel": {
+      "name_zh": "复古像素",
+      "use_for": "game logic, playful developer tools, retro computing, educational maps",
+      "palette": "limited 8-bit palette with dark navy, cream, cyan, green, coral",
+      "prompt": "Render as deliberate 8-bit pixel-art information design using a limited palette, crisp nearest-neighbor edges, tile-based panels, pixel icons, and game-UI framing. Maintain exact arrow direction and node grouping through strong pixel paths and high-contrast label boxes; use a readable pixel-inspired font treatment without sacrificing character recognition.",
+      "avoid": "blurred scaling, excessive sprite scenery, low-contrast text, inconsistent pixel density"
+    },
+    "watercolor": {
+      "name_zh": "水彩插画",
+      "use_for": "human-centered services, education, sustainability, gentle storytelling",
+      "palette": "warm paper, transparent blue, green, coral, ochre",
+      "prompt": "Render as a refined watercolor educational diagram on warm paper with transparent blue, green, coral, and ochre washes behind clean structural shapes. Keep labels, arrows, and boundaries as crisp inked overlays while watercolor supplies mood and grouping rather than semantics.",
+      "avoid": "washed-out text, uncontrolled pigment across arrows, photographic realism, overly sentimental decoration"
+    },
+    "dark-luxury": {
+      "name_zh": "深色高端",
+      "use_for": "premium product strategy, executive launches, high-end technology presentations",
+      "palette": "charcoal black, graphite, champagne gold, restrained emerald",
+      "prompt": "Render as a premium dark presentation graphic with charcoal and graphite layers, fine champagne-gold rules, restrained emerald highlights, subtle material depth, precise luminous typography, and spacious executive composition. Use metallic accents sparingly to encode hierarchy, never as ornamental noise.",
+      "avoid": "gaudy gold, casino aesthetics, excessive gloss, dark-on-dark labels, cinematic scenery"
+    },
+    "hand-drawn-workshop": {
+      "name_zh": "手绘工作坊",
+      "use_for": "brainstorming, product discovery, retrospectives, workshop synthesis",
+      "palette": "off-white board, charcoal marker, blue, green, orange sticky-note accents",
+      "prompt": "Render as a polished workshop sketch with off-white board texture, confident charcoal marker lines, blue-green-orange sticky-note grouping, simple hand-drawn icons, and naturally varied but highly readable lettering. Preserve rigorous alignment and connector direction beneath the approachable hand-drawn surface.",
+      "avoid": "messy illegible scribbles, arbitrary crossed-out marks, overlapping notes, inconsistent arrowheads"
+    }
+  }
+}

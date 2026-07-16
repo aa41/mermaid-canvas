@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+mermaid-canvas/node_modules/
+.mermaid-canvas/
+__pycache__/
+*.pyc
